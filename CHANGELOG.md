@@ -1,5 +1,13 @@
 # Changelog
 
+## [v3.1.0](https://github.com/uphold/uphold-validator.js/releases/tag/v3.1.0) (2026-12-11)
+
+- Bump validator.js-asserts to 11.0.2 [\#61](https://github.com/uphold/uphold-validator.js/pull/61) ([josecarlosbrandao](https://github.com/josecarlosbrandao))
+- Bump validator.js-asserts to 10.1.0 [\#62](https://github.com/uphold/uphold-validator.js/pull/62) ([josecarlosbrandao](https://github.com/josecarlosbrandao))
+- Update `release` workflow to use trusted publishing [\#52](https://github.com/uphold/uphold-validator.js/pull/52) ([risantos](https://github.com/risantos))
+- Set input type of `validate()` to `unknown` [\#54](https://github.com/uphold/uphold-validator.js/pull/54) ([francescouph](https://github.com/francescouph))
+- Bump js-yaml from 4.1.0 to 4.1.1 [\#49](https://github.com/uphold/uphold-validator.js/pull/49) ([dependabot](https://github.com/apps/dependabot))
+
 ## [v3.0.2](https://github.com/uphold/uphold-validator.js/releases/tag/v3.0.2) (2025-11-20)
 
 - Bump `validator.js-asserts` dependency to v10 [\#50](https://github.com/uphold/uphold-validator.js/pull/50) ([goncalvesnelson](https://github.com/goncalvesnelson))
